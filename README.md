@@ -8,7 +8,34 @@ Open it, host it anywhere, move it to a custom domain whenever she's ready.
 
 ---
 
-## Look at it
+## The link to send her
+
+**<https://ajlfc4ever.github.io/lostresgatosnegros/>**
+
+Hosted on GitHub Pages from the `main` branch of
+`ajlfc4ever/lostresgatosnegros`. Every page works, every link is clickable, and
+it opens on any phone anywhere — no domain needed.
+
+The repository is **public** (free GitHub Pages requires it), so anyone with the
+link can open the site. While it's a preview, every page carries
+`<meta name="robots" content="noindex, nofollow">`, so it will not show up in
+Google. It is unlisted, not secret.
+
+To take it down entirely:
+
+```bash
+gh repo delete ajlfc4ever/lostresgatosnegros --yes
+```
+
+### Updating the live site
+
+Push to `main` and Pages rebuilds in about a minute:
+
+```bash
+git add -A && git commit -m "..." && git push
+```
+
+### Look at it locally instead
 
 ```bash
 node tools/serve.mjs
@@ -141,8 +168,17 @@ It's a folder of static files, so any host works. The easiest path:
 Nothing in the site assumes a domain, an absolute URL, or a server. All links
 are relative.
 
-Before it goes public it's worth adding: a `robots.txt`, an Open Graph image for
-link previews, and a Google Business Profile.
+On GitHub Pages specifically: add the domain under Settings → Pages → Custom
+domain, then point the DNS at GitHub. Nothing in the site has to change.
+
+**At launch, let Google see it again:**
+
+```bash
+node tools/set-noindex.mjs off
+```
+
+Also worth adding then: an Open Graph image so the link previews nicely when
+she shares it on WhatsApp, and a Google Business Profile.
 
 ---
 
