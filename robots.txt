@@ -1,0 +1,7 @@
+# Crawling is allowed on purpose: every page carries
+# <meta name="robots" content="noindex, nofollow"> while the site is a private
+# preview, and a crawler has to be able to read the page to obey it.
+#
+# At launch, run:  node tools/set-noindex.mjs off
+User-agent: *
+Allow: /

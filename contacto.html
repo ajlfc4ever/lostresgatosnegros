@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.className += ' js';</script>
+<title data-i18n="contacto.title">Contacto — Los Tres Gatos Negros</title>
+<meta name="description" data-i18n-attr="content:contacto.description" content="Pide tu cotización de tortas personalizadas y bocaditos. Escríbenos por WhatsApp o envía tu consulta. Entregas en Guayaquil y Daule, Ecuador.">
+<meta name="theme-color" content="#14110f">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/img/brand/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/img/brand/icon-180.png">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main" data-i18n="nav.skip">Saltar al contenido</a>
+<div id="lang-announce" class="visually-hidden" role="status" aria-live="polite"></div>
+
+<header class="header">
+  <a class="brand" href="index.html">
+    <img src="assets/img/brand/cats-light.png" alt="" width="520" height="296" aria-hidden="true">
+    <span class="brand-text">
+      <span class="brand-name">Los Tres Gatos Negros</span>
+      <span class="brand-tag">Postres y Bocaditos</span>
+    </span>
+  </a>
+
+  <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav"
+          aria-label="Menú" data-i18n-attr="aria-label:nav.menuBtn"><span></span></button>
+
+  <nav class="nav" id="site-nav" aria-label="Principal" data-i18n-attr="aria-label:nav.label">
+    <ul>
+      <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+      <li><a href="tortas.html" data-i18n="nav.cakes">Tortas</a></li>
+      <li><a href="mesa.html" data-i18n="nav.menu">Mesa dulce y salada</a></li>
+      <li><a href="galeria.html" data-i18n="nav.gallery">Galería</a></li>
+      <li><a href="nosotros.html" data-i18n="nav.about">Nosotros</a></li>
+      <li><a href="contacto.html" aria-current="page" data-i18n="nav.contact">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <div class="lang" role="group" aria-label="Idioma" data-i18n-attr="aria-label:nav.langLabel">
+    <button type="button" data-lang-btn="es" aria-pressed="true" lang="es">ES</button>
+    <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="page-head__bg">
+      <picture>
+        <source srcset="assets/img/shots.webp" type="image/webp">
+        <img src="assets/img/shots.jpg" width="658" height="799" alt="">
+      </picture>
+    </div>
+    <div class="shell">
+      <span class="eyebrow" data-i18n="contacto.eyebrow">Contacto</span>
+      <h1 data-i18n="contacto.h1">Cuéntanos tu fecha</h1>
+      <p class="lede" data-i18n="contacto.lede">
+        La forma más rápida es WhatsApp. Si prefieres dejar todos los datos
+        de una vez, usa el formulario y te llegará listo para enviar.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="shell">
+      <div class="split" style="align-items:start;gap:clamp(2.5rem,1rem+5vw,6rem)">
+
+        <!-- ------------------------------------------------------ formulario -->
+        <div class="split__body" style="max-width:none">
+          <div class="head reveal" style="margin-bottom:2.2rem">
+            <span class="eyebrow" data-i18n="contacto.formEyebrow">Formulario</span>
+            <h2 class="section-title" data-i18n="contacto.formTitle">Pide tu <em>cotización</em></h2>
+            <p data-i18n="contacto.formText">
+              Completa lo que sepas. Al enviar, se abre WhatsApp con tu
+              consulta ya escrita: solo tienes que pulsar enviar.
+            </p>
+          </div>
+
+          <form class="form reveal" id="contacto-form" novalidate>
+            <div class="form__grid">
+              <div class="field">
+                <label for="f-nombre" data-i18n="contacto.fName">Nombre <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="f-nombre" name="nombre" autocomplete="name" required
+                       aria-describedby="f-nombre-error">
+                <p class="field__error" id="f-nombre-error"></p>
+              </div>
+
+              <div class="field">
+                <label for="f-telefono" data-i18n="contacto.fPhone">WhatsApp o teléfono <span class="req" aria-hidden="true">*</span></label>
+                <input type="tel" id="f-telefono" name="telefono" autocomplete="tel" required
+                       aria-describedby="f-telefono-error">
+                <p class="field__error" id="f-telefono-error"></p>
+              </div>
+
+              <div class="field">
+                <label for="f-evento" data-i18n="contacto.fEvent">Tipo de evento</label>
+                <select id="f-evento" name="evento">
+                  <option value="" data-i18n="contacto.optChoose">Selecciona una opción</option>
+                  <option data-i18n="contacto.optWedding">Boda</option>
+                  <option data-i18n="contacto.optChristening">Bautizo o comunión</option>
+                  <option data-i18n="contacto.optBirthday">Cumpleaños</option>
+                  <option data-i18n="contacto.optBaby">Baby shower o revelación</option>
+                  <option data-i18n="contacto.optCorporate">Evento corporativo</option>
+                  <option data-i18n="contacto.optOther">Otro</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="f-fecha" data-i18n="contacto.fDate">Fecha del evento</label>
+                <input type="date" id="f-fecha" name="fecha">
+              </div>
+
+              <div class="field">
+                <label for="f-invitados" data-i18n="contacto.fGuests">Número de invitados</label>
+                <input type="number" id="f-invitados" name="invitados" min="1" inputmode="numeric">
+              </div>
+
+              <div class="field">
+                <label for="f-ciudad" data-i18n="contacto.fCity">Ciudad de entrega</label>
+                <select id="f-ciudad" name="ciudad">
+                  <option value="" data-i18n="contacto.optChoose">Selecciona una opción</option>
+                  <option>Guayaquil</option>
+                  <option>Daule</option>
+                  <option data-i18n="contacto.optOtherCity">Otra</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-mensaje" data-i18n="contacto.fMessage">Qué tienes en mente</label>
+              <textarea id="f-mensaje" name="mensaje"
+                        placeholder="Una torta de dos pisos y mesa de bocaditos para 80 personas…"
+                        data-i18n-attr="placeholder:contacto.fMessagePlaceholder"></textarea>
+              <p class="field__hint" data-i18n="contacto.fMessageHint">
+                Si tienes una foto de referencia, envíala luego por WhatsApp.
+              </p>
+            </div>
+
+            <div class="btn-row" style="margin-top:0.6rem">
+              <button type="submit" class="btn" data-i18n="contacto.submit">Enviar por WhatsApp</button>
+              <button type="button" class="btn btn--ghost" data-send-email data-i18n="contacto.submitEmail">Enviar por correo</button>
+            </div>
+
+            <p id="form-status" role="status" aria-live="polite" class="field__hint"></p>
+
+            <p class="form__note" data-i18n="contacto.privacy">
+              Tus datos se usan solo para responder a esta consulta. El
+              formulario no guarda nada: arma el mensaje y lo abre en tu
+              WhatsApp o en tu correo para que lo envíes tú.
+            </p>
+
+            <noscript>
+              <p class="form__note" data-i18n="contacto.noscript">
+                El formulario necesita JavaScript. Escríbenos directamente por
+                WhatsApp o por Instagram y te respondemos igual de rápido.
+              </p>
+            </noscript>
+          </form>
+        </div>
+
+        <!-- ---------------------------------------------------------- datos -->
+        <aside class="split__media">
+          <div class="section--dark reveal" style="padding:clamp(2rem,1.2rem+2.5vw,3.2rem);border-radius:2px">
+            <span class="eyebrow" data-i18n="contacto.directEyebrow">Directo</span>
+            <h2 class="section-title" style="font-size:var(--step-2);margin-bottom:2.2rem" data-i18n="contacto.directTitle">Hablemos ahora</h2>
+
+            <ul class="detail-list">
+              <li>
+                <p class="detail__k" data-i18n="contacto.dWa">WhatsApp</p>
+                <p class="detail__v">
+                  <a data-wa data-wa-external href="#" data-i18n="contacto.dWaLink">Abrir conversación</a>
+                </p>
+              </li>
+              <li data-wa-display-wrap>
+                <p class="detail__k" data-i18n="contacto.dPhone">Teléfono</p>
+                <p class="detail__v"><span data-wa-display></span></p>
+              </li>
+              <li>
+                <p class="detail__k" data-i18n="contacto.dIg">Instagram</p>
+                <p class="detail__v">
+                  <a data-instagram href="https://www.instagram.com/lostresgatosnegros_postres/" target="_blank" rel="noopener">@lostresgatosnegros_postres</a>
+                </p>
+              </li>
+              <li>
+                <p class="detail__k" data-i18n="contacto.dCat">Catálogo</p>
+                <p class="detail__v">
+                  <a data-catalogue href="https://bit.ly/los-tres-gatos-negros" target="_blank" rel="noopener" data-i18n="contacto.dCatLink">Ver el catálogo completo</a>
+                </p>
+              </li>
+              <li>
+                <p class="detail__k" data-i18n="contacto.dArea">Cobertura</p>
+                <p class="detail__v" data-i18n="contacto.dAreaText">Guayaquil y Daule, Ecuador</p>
+              </li>
+            </ul>
+
+            <div class="rule" style="margin-bottom:0">
+              <img src="assets/img/brand/cats-light.png" alt="" width="520" height="296" aria-hidden="true">
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="shell">
+    <div class="footer__top">
+      <div>
+        <img class="footer__logo" src="assets/img/brand/lockup-light.png" alt="Los Tres Gatos Negros — Postres y Bocaditos" width="1084" height="382" data-i18n-attr="alt:footer.logoAlt">
+        <p data-i18n="footer.blurb">
+          Tortas y bocaditos personalizados, hechos a mano en Ecuador.
+        </p>
+        <ul class="social">
+          <li>
+            <a data-instagram href="https://www.instagram.com/lostresgatosnegros_postres/" target="_blank" rel="noopener"
+               aria-label="Instagram" data-i18n-attr="aria-label:footer.ig">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a data-wa data-wa-external href="#" aria-label="WhatsApp" data-i18n-attr="aria-label:footer.wa">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.13-.15.17-.25.25-.42.09-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42l-.47-.01c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.13.17 1.74 2.66 4.22 3.73.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"></path>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 data-i18n="footer.exploreTitle">Explorar</h2>
+        <ul>
+          <li><a href="tortas.html" data-i18n="nav.cakes">Tortas</a></li>
+          <li><a href="mesa.html" data-i18n="nav.menu">Mesa dulce y salada</a></li>
+          <li><a href="galeria.html" data-i18n="nav.gallery">Galería</a></li>
+          <li><a href="nosotros.html" data-i18n="nav.about">Nosotros</a></li>
+          <li><a href="contacto.html" data-i18n="nav.contact">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 data-i18n="footer.contactTitle">Contacto</h2>
+        <ul>
+          <li><a data-wa data-wa-external href="#" data-i18n="footer.waLink">WhatsApp</a></li>
+          <li><a data-instagram href="https://www.instagram.com/lostresgatosnegros_postres/" target="_blank" rel="noopener">@lostresgatosnegros_postres</a></li>
+          <li data-i18n="footer.cities">Envíos a Guayaquil y Daule</li>
+          <li data-i18n="footer.country">Hecho en Ecuador</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span data-year>2026</span> Los Tres Gatos Negros</p>
+      <p class="spacer" data-i18n="footer.made">Postres y bocaditos personalizados</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/i18n-en.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

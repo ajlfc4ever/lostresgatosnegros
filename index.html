@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.className += ' js';</script>
+<title data-i18n="home.title">Los Tres Gatos Negros — Tortas y bocaditos de autor · Guayaquil y Daule</title>
+<meta name="description" data-i18n-attr="content:home.description" content="Tortas personalizadas, bocaditos y mesas de postres hechos a mano en Ecuador. Bodas, bautizos, celebraciones y eventos corporativos. Entregas en Guayaquil y Daule.">
+<meta name="theme-color" content="#14110f">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/img/brand/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/img/brand/icon-180.png">
+<!-- Preload the same file <picture> will choose. Preloading the JPEG instead
+     would download the hero twice, since the WebP source always wins. The
+     `type` makes browsers without WebP skip the preload rather than waste it. -->
+<link rel="preload" as="image" href="assets/img/hero-cake.webp" type="image/webp" fetchpriority="high">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main" data-i18n="nav.skip">Saltar al contenido</a>
+<div id="lang-announce" class="visually-hidden" role="status" aria-live="polite"></div>
+
+<header class="header">
+  <a class="brand" href="index.html">
+    <img src="assets/img/brand/cats-light.png" alt="" width="520" height="296" aria-hidden="true">
+    <span class="brand-text">
+      <span class="brand-name">Los Tres Gatos Negros</span>
+      <span class="brand-tag">Postres y Bocaditos</span>
+    </span>
+  </a>
+
+  <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav"
+          aria-label="Menú" data-i18n-attr="aria-label:nav.menuBtn"><span></span></button>
+
+  <nav class="nav" id="site-nav" aria-label="Principal" data-i18n-attr="aria-label:nav.label">
+    <ul>
+      <li><a href="index.html" aria-current="page" data-i18n="nav.home">Inicio</a></li>
+      <li><a href="tortas.html" data-i18n="nav.cakes">Tortas</a></li>
+      <li><a href="mesa.html" data-i18n="nav.menu">Mesa dulce y salada</a></li>
+      <li><a href="galeria.html" data-i18n="nav.gallery">Galería</a></li>
+      <li><a href="nosotros.html" data-i18n="nav.about">Nosotros</a></li>
+      <li><a href="contacto.html" data-i18n="nav.contact">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <div class="lang" role="group" aria-label="Idioma" data-i18n-attr="aria-label:nav.langLabel">
+    <button type="button" data-lang-btn="es" aria-pressed="true" lang="es">ES</button>
+    <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================================================================ hero -->
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow" data-i18n="home.heroEyebrow">Guayaquil · Daule · Ecuador</span>
+      <h1 class="hero-title" data-i18n="home.heroTitle">El detalle que <em>nadie olvida</em></h1>
+      <p class="hero-lede" data-i18n="home.heroLede">
+        Tortas de autor y mesas de bocaditos hechas a mano, para bodas, bautizos
+        y celebraciones donde cada detalle está mirado de cerca.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn--solid-gold" data-wa data-wa-external href="contacto.html" data-i18n="home.heroCtaBook">Reservar una fecha</a>
+        <a class="btn btn--gold" href="mesa.html" data-i18n="home.heroCtaMenu">Ver la carta</a>
+      </div>
+      <p class="hero-meta">
+        <span data-i18n="home.heroTag1">Bodas</span>
+        <span data-i18n="home.heroTag2">Bautizos y comuniones</span>
+        <span data-i18n="home.heroTag3">Eventos corporativos</span>
+      </p>
+    </div>
+
+    <div class="hero-figure">
+      <picture>
+        <source srcset="assets/img/hero-cake.webp" type="image/webp">
+        <img src="assets/img/hero-cake.jpg" width="1600" height="2133" fetchpriority="high"
+             data-i18n-attr="alt:home.heroAlt"
+             alt="Torta de bautizo cubierta en buttercream rosa pálido, coronada por una guirnalda de paniculata blanca, con el nombre «Mia» en letras doradas y una cruz dorada al frente.">
+      </picture>
+    </div>
+
+    <a class="hero-scroll" href="#casa" data-i18n="home.scroll">Desliza</a>
+  </section>
+
+  <!-- =============================================================== casa -->
+  <section class="section" id="casa">
+    <div class="shell">
+      <div class="split">
+        <div class="split__media">
+          <div class="frame frame--tall frame--gilt reveal-img">
+            <picture>
+              <source srcset="assets/img/truffles-gold.webp" type="image/webp">
+              <img src="assets/img/truffles-gold.jpg" width="1200" height="1600" loading="lazy" decoding="async"
+                   data-i18n-attr="alt:home.trufflesAlt"
+                   alt="Bandejas de trufas artesanales: unas en azul turquesa rematadas con hoja de oro, otras espolvoreadas con cacao, todas en capacillos de papel.">
+            </picture>
+          </div>
+        </div>
+
+        <div class="split__body reveal">
+          <span class="eyebrow" data-i18n="home.casaEyebrow">Casa artesanal</span>
+          <h2 class="section-title" data-i18n="home.casaTitle">Tres gatos negros,<br><em>una sola obsesión</em></h2>
+          <p data-i18n="home.casaP1">
+            Todo se hornea a la orden y se termina a mano, pieza por pieza. Nada
+            sale en serie: cada bandeja se arma, se revisa y se corrige antes de
+            que la caja se cierre.
+          </p>
+          <p data-i18n="home.casaP2">
+            Es un trabajo lento por decisión propia. Por eso tomamos un número
+            limitado de eventos por fecha, y por eso lo que llega a la mesa se
+            ve exactamente como se prometió.
+          </p>
+          <div class="btn-row">
+            <a class="link" href="nosotros.html" data-i18n="home.casaLink">Conocer la casa</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ catálogo -->
+  <section class="section section--deep">
+    <div class="shell">
+      <div class="head head--centre reveal">
+        <span class="eyebrow" data-i18n="home.catEyebrow">Qué hacemos</span>
+        <h2 class="section-title" data-i18n="home.catTitle">Tres formas de <em>llenar una mesa</em></h2>
+        <p class="lede" data-i18n="home.catLede">
+          Desde una torta única que sostiene toda la celebración, hasta la mesa
+          completa de dulce y sal para cien invitados.
+        </p>
+      </div>
+
+      <div class="cards">
+        <a class="card reveal" data-delay="1" href="tortas.html">
+          <div class="card__media">
+            <picture>
+              <source srcset="assets/img/cake-interior.webp" type="image/webp">
+              <img src="assets/img/cake-interior.jpg" width="450" height="800" loading="lazy" decoding="async" alt="">
+            </picture>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title" data-i18n="home.card1Title">Tortas de autor</h3>
+            <p class="card__text" data-i18n="home.card1Text">
+              Once masas, cinco rellenos y cinco coberturas. Se diseña contigo,
+              desde el bizcocho hasta el último adorno.
+            </p>
+            <span class="card__more" data-i18n="home.card1More">Ver tortas</span>
+          </div>
+        </a>
+
+        <a class="card reveal" data-delay="2" href="mesa.html">
+          <div class="card__media">
+            <picture>
+              <source srcset="assets/img/marzipan.webp" type="image/webp">
+              <img src="assets/img/marzipan.jpg" width="800" height="600" loading="lazy" decoding="async" alt="">
+            </picture>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title" data-i18n="home.card2Title">Mesa de bocaditos</h3>
+            <p class="card__text" data-i18n="home.card2Text">
+              Dulce y sal por unidad, con precio claro. Para mesas que tienen
+              que verse llenas y verse impecables.
+            </p>
+            <span class="card__more" data-i18n="home.card2More">Ver la carta</span>
+          </div>
+        </a>
+
+        <a class="card reveal" data-delay="3" href="mesa.html#enteros">
+          <div class="card__media">
+            <picture>
+              <source srcset="assets/img/tiramisu.webp" type="image/webp">
+              <img src="assets/img/tiramisu.jpg" width="660" height="600" loading="lazy" decoding="async" alt="">
+            </picture>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title" data-i18n="home.card3Title">Postres enteros</h3>
+            <p class="card__text" data-i18n="home.card3Text">
+              Tiramisù, tres leches, cheesecakes, pavlova y los clásicos de
+              siempre, completos para servir en casa.
+            </p>
+            <span class="card__more" data-i18n="home.card3More">Ver postres</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================== ocasiones -->
+  <section class="section section--dark">
+    <div class="shell">
+      <div class="split split--reverse">
+        <div class="split__media">
+          <div class="frame frame--wide frame--gilt reveal-img">
+            <picture>
+              <source srcset="assets/img/event-table.webp" type="image/webp">
+              <img src="assets/img/event-table.jpg" width="800" height="600" loading="lazy" decoding="async"
+                   data-i18n-attr="alt:home.eventAlt"
+                   alt="Mesa de postres montada para un cumpleaños: torta de dos pisos con paniculata y rosas, macarons y bocaditos sobre bases doradas, arco floral y globos en rosa y dorado.">
+            </picture>
+          </div>
+        </div>
+
+        <div class="split__body reveal">
+          <span class="eyebrow" data-i18n="home.occEyebrow">Ocasiones</span>
+          <h2 class="section-title" data-i18n="home.occTitle">Para el día que <em>no se repite</em></h2>
+          <p data-i18n="home.occLede">
+            Montamos la mesa completa o entregamos lista la pieza central. En
+            cualquiera de los dos casos, el estándar es el mismo.
+          </p>
+
+          <div class="spec" style="margin-top:2.6rem">
+            <div>
+              <h3 class="spec__title" data-i18n="home.occ1Title">Bodas</h3>
+              <p class="card__text" data-i18n="home.occ1Text">
+                Torta principal, mesa de dulces y bocaditos de sal para el
+                cóctel, coordinados en un mismo lenguaje.
+              </p>
+            </div>
+            <div>
+              <h3 class="spec__title" data-i18n="home.occ2Title">Bautizos y comuniones</h3>
+              <p class="card__text" data-i18n="home.occ2Text">
+                Piezas sobrias, flores naturales y detalles en dorado, sin
+                caer en lo infantil.
+              </p>
+            </div>
+            <div>
+              <h3 class="spec__title" data-i18n="home.occ3Title">Corporativo y protocolo</h3>
+              <p class="card__text" data-i18n="home.occ3Text">
+                Bocaditos por unidad, cantidades exactas y entrega puntual en
+                oficinas y salones de evento.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================= proceso -->
+  <section class="section">
+    <div class="shell">
+      <div class="head reveal">
+        <span class="eyebrow" data-i18n="home.procEyebrow">Cómo se encarga</span>
+        <h2 class="section-title" data-i18n="home.procTitle">Cuatro pasos, <em>sin sorpresas</em></h2>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal" data-delay="1">
+          <h3 data-i18n="home.step1Title">Conversamos</h3>
+          <p data-i18n="home.step1Text">
+            Nos cuentas la fecha, cuántos invitados esperas y el tono del
+            evento. Un mensaje de WhatsApp basta para empezar.
+          </p>
+        </div>
+        <div class="step reveal" data-delay="2">
+          <h3 data-i18n="home.step2Title">Diseñamos</h3>
+          <p data-i18n="home.step2Text">
+            Proponemos masas, rellenos, cobertura y acabado, con la cantidad
+            de bocaditos que realmente necesita tu mesa.
+          </p>
+        </div>
+        <div class="step reveal" data-delay="3">
+          <h3 data-i18n="home.step3Title">Confirmamos</h3>
+          <p data-i18n="home.step3Text">
+            Se cierra el presupuesto y se reserva la fecha. A partir de ahí
+            el día es tuyo y la cocina trabaja para él.
+          </p>
+        </div>
+        <div class="step reveal" data-delay="4">
+          <h3 data-i18n="home.step4Title">Entregamos</h3>
+          <p data-i18n="home.step4Text">
+            Envíos a Guayaquil y Daule, en frío cuando hace falta y a la hora
+            acordada, no «en el transcurso del día».
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================= galería -->
+  <section class="section section--dark section--tight">
+    <div class="shell">
+      <div class="head head--centre reveal">
+        <span class="eyebrow" data-i18n="home.galEyebrow">Galería</span>
+        <h2 class="section-title" data-i18n="home.galTitle">Lo último que <em>salió de la cocina</em></h2>
+      </div>
+
+      <div class="cards">
+        <figure class="frame frame--square reveal" data-delay="1" style="margin:0">
+          <picture>
+            <source srcset="assets/img/shots.webp" type="image/webp">
+            <img src="assets/img/shots.jpg" width="658" height="799" loading="lazy" decoding="async"
+                 data-i18n-attr="alt:home.gal1Alt"
+                 alt="Shots de cheesecake en vasitos de cristal, con base de galleta, crema y compota de frutos rojos, sobre una bandeja dorada con cristales.">
+          </picture>
+        </figure>
+        <figure class="frame frame--square reveal" data-delay="2" style="margin:0">
+          <picture>
+            <source srcset="assets/img/pavlovas.webp" type="image/webp">
+            <img src="assets/img/pavlovas.jpg" width="600" height="800" loading="lazy" decoding="async"
+                 data-i18n-attr="alt:home.gal2Alt"
+                 alt="Bandeja de mini pavlovas con ganache de chocolate y una fresa laminada sobre cada una.">
+          </picture>
+        </figure>
+        <figure class="frame frame--square reveal" data-delay="3" style="margin:0">
+          <picture>
+            <source srcset="assets/img/alfajores.webp" type="image/webp">
+            <img src="assets/img/alfajores.jpg" width="600" height="800" loading="lazy" decoding="async"
+                 data-i18n-attr="alt:home.gal3Alt"
+                 alt="Mini alfajores rellenos de dulce de leche, espolvoreados con azúcar impalpable, en capacillos rosados.">
+          </picture>
+        </figure>
+        <figure class="frame frame--square reveal" data-delay="4" style="margin:0">
+          <picture>
+            <source srcset="assets/img/plate.webp" type="image/webp">
+            <img src="assets/img/plate.jpg" width="600" height="800" loading="lazy" decoding="async"
+                 data-i18n-attr="alt:home.gal4Alt"
+                 alt="Plato de cerámica verde con caracoles de hojaldre rellenos de manjar, bolitas de coco, suspiros rosados y alfajores.">
+          </picture>
+        </figure>
+      </div>
+
+      <div class="btn-row" style="justify-content:center">
+        <a class="btn btn--gold" href="galeria.html" data-i18n="home.galCta">Ver la galería completa</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================= cta -->
+  <section class="section section--deep section--tight">
+    <div class="shell shell--narrow" style="text-align:center">
+      <div class="reveal">
+        <span class="eyebrow" data-i18n="home.ctaEyebrow">Reservas</span>
+        <h2 class="section-title" data-i18n="home.ctaTitle">¿Tienes una fecha <em>en mente?</em></h2>
+        <p class="lede" style="margin-inline:auto" data-i18n="home.ctaLede">
+          Cuéntanos el día, el número de invitados y el tipo de evento.
+          Respondemos con una propuesta y un presupuesto claro.
+        </p>
+        <div class="btn-row" style="justify-content:center">
+          <a class="btn" data-wa data-wa-external href="contacto.html" data-i18n="home.ctaWa">Escribir por WhatsApp</a>
+          <a class="btn btn--ghost" href="contacto.html" data-i18n="home.ctaForm">Enviar una consulta</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================================== instagram -->
+  <section class="section section--dark section--tight" aria-labelledby="ig-title">
+    <div class="shell">
+      <div class="head head--centre reveal">
+        <span class="eyebrow">Instagram</span>
+        <h2 class="section-title" id="ig-title" data-i18n="ig.title">Lo más reciente, <em>primero en Instagram</em></h2>
+        <p class="lede" data-i18n="ig.lede">
+          Cada pedido que sale de la cocina termina ahí. Síguenos para ver lo
+          último antes que nadie.
+        </p>
+        <a class="ig-handle" data-instagram href="https://www.instagram.com/lostresgatosnegros_postres/" target="_blank" rel="noopener">@lostresgatosnegros_postres</a>
+      </div>
+
+      <ul class="ig-grid">
+        <li>
+          <a class="ig-tile" data-instagram href="https://www.instagram.com/lostresgatosnegros_postres/" target="_blank" rel="noopener"
+             data-i18n-attr="aria-label:gal.truffles.a" aria-label="Bandejas de trufas artesanales en azul turquesa rematadas con hoja de oro comestible, junto a trufas espolvoreadas con cacao, todas en capacillos de papel.">
+            <picture><source srcset="assets/img/truffles-gold-sm.webp" type="image/webp">
+              <img src="assets/img/truffles-gold-sm.jpg" width="600" height="800" loading="lazy" decoding="async" alt=""></picture>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>
+          </a>
+        </li>
+        <li>
+          <a class="ig-tile" data-instagram href="https://www.instagram.com/lostresgatosnegros_postres/" target="_blank" rel="noopener"
+             data-i18n-attr="aria-label:gal.mia.a" aria-label="Torta de bautizo cubierta en buttercream rosa pálido, coronada por una guirnalda de paniculata blanca, con el nombre «Mia» en letras doradas y una cruz dorada al frente.">
+            <picture><source srcset="assets/img/hero-cake-sm.webp" type="image/webp">
+              <img src="assets/img/hero-cake-sm.jpg" width="800" height="1067" loading="lazy" decoding="async" alt=""></picture>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>
+          </a>
+        </li>
+        <li>
+          <a class="ig-tile" data-instagram href="https://www.instagram.com/lostresgatosnegros_postres/" target="_blank" rel="noopener"
+             data-i18n-attr="aria-label:gal.marzipan.a" aria-label="Caja de frutitas de mazapán moldeadas a mano en forma de calabazas, manzanas y peras, junto a bolitas blancas decoradas con flores de azúcar y hoja de oro.">
+            <picture><source srcset="assets/img/marzipan-sm.webp" type="image/webp">
+              <img src="assets/img/marzipan-sm.jpg" width="500" height="375" loading="lazy" decoding="async" alt=""></picture>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>
+          </a>
+        </li>
+        <li>
+          <a class="ig-tile" data-instagram href="https://www.instagram.com/lostresgatosnegros_postres/" target="_blank" rel="noopener"
+             data-i18n-attr="aria-label:gal.shots.a" aria-label="Shots de cheesecake en vasitos de cristal, con base de galleta, crema y compota de frutos rojos, servidos sobre una bandeja dorada con cristales.">
+            <picture><source srcset="assets/img/shots-sm.webp" type="image/webp">
+              <img src="assets/img/shots-sm.jpg" width="500" height="607" loading="lazy" decoding="async" alt=""></picture>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>
+          </a>
+        </li>
+        <li>
+          <a class="ig-tile" data-instagram href="https://www.instagram.com/lostresgatosnegros_postres/" target="_blank" rel="noopener"
+             data-i18n-attr="aria-label:gal.pavlovas.a" aria-label="Bandeja de mini pavlovas de merengue, cada una con ganache de chocolate y una fresa laminada encima.">
+            <picture><source srcset="assets/img/pavlovas-sm.webp" type="image/webp">
+              <img src="assets/img/pavlovas-sm.jpg" width="500" height="667" loading="lazy" decoding="async" alt=""></picture>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>
+          </a>
+        </li>
+        <li>
+          <a class="ig-tile" data-instagram href="https://www.instagram.com/lostresgatosnegros_postres/" target="_blank" rel="noopener"
+             data-i18n-attr="aria-label:gal.coconut.a" aria-label="Bandeja llena de trufas de coco rebozadas en coco rallado, colocadas en capacillos rosa fucsia.">
+            <picture><source srcset="assets/img/coconut-sm.webp" type="image/webp">
+              <img src="assets/img/coconut-sm.jpg" width="500" height="667" loading="lazy" decoding="async" alt=""></picture>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>
+          </a>
+        </li>
+      </ul>
+
+      <div class="btn-row" style="justify-content:center">
+        <a class="btn btn--solid-gold" data-instagram href="https://www.instagram.com/lostresgatosnegros_postres/" target="_blank" rel="noopener" data-i18n="ig.cta">Seguir en Instagram</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="shell">
+    <div class="footer__top">
+      <div>
+        <img class="footer__logo" src="assets/img/brand/lockup-light.png" alt="Los Tres Gatos Negros — Postres y Bocaditos" width="1084" height="382" data-i18n-attr="alt:footer.logoAlt">
+        <p data-i18n="footer.blurb">
+          Tortas y bocaditos personalizados, hechos a mano en Ecuador.
+        </p>
+        <ul class="social">
+          <li>
+            <a data-instagram href="https://www.instagram.com/lostresgatosnegros_postres/" target="_blank" rel="noopener"
+               aria-label="Instagram" data-i18n-attr="aria-label:footer.ig">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a data-wa data-wa-external href="contacto.html" aria-label="WhatsApp" data-i18n-attr="aria-label:footer.wa">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.13-.15.17-.25.25-.42.09-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42l-.47-.01c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.13.17 1.74 2.66 4.22 3.73.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"></path>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 data-i18n="footer.exploreTitle">Explorar</h2>
+        <ul>
+          <li><a href="tortas.html" data-i18n="nav.cakes">Tortas</a></li>
+          <li><a href="mesa.html" data-i18n="nav.menu">Mesa dulce y salada</a></li>
+          <li><a href="galeria.html" data-i18n="nav.gallery">Galería</a></li>
+          <li><a href="nosotros.html" data-i18n="nav.about">Nosotros</a></li>
+          <li><a href="contacto.html" data-i18n="nav.contact">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 data-i18n="footer.contactTitle">Contacto</h2>
+        <ul>
+          <li><a data-wa data-wa-external href="contacto.html" data-i18n="footer.waLink">WhatsApp</a></li>
+          <li><a data-instagram href="https://www.instagram.com/lostresgatosnegros_postres/" target="_blank" rel="noopener">@lostresgatosnegros_postres</a></li>
+          <li data-i18n="footer.cities">Envíos a Guayaquil y Daule</li>
+          <li data-i18n="footer.country">Hecho en Ecuador</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span data-year>2026</span> Los Tres Gatos Negros</p>
+      <p class="spacer" data-i18n="footer.made">Postres y bocaditos personalizados</p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" data-wa data-wa-external href="contacto.html" data-i18n-attr="aria-label:footer.waFloat" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2Zm4.52 12.15c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.13-.15.17-.25.25-.42.09-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42l-.47-.01c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.13.17 1.74 2.66 4.22 3.73.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"></path>
+  </svg>
+  <span class="wa-float__label" data-i18n="footer.waFloatLabel">WhatsApp</span>
+</a>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/i18n-en.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
